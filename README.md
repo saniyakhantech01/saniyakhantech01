@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **saniyakhantech01/saniyakhantech01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -134,4 +133,3 @@ Sarvepalli Radhakrishnan University, Bhopal
 </p>
 
 - ⚡ Fun fact: ...
--->
